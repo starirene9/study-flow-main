@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308" role="img">
+<title>StudyFlow — Focus sessions and movement breaks</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#0b172e"/><stop offset="1" stop-color="#182950"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#70e8f2" stop-opacity="0"/><stop offset=".42" stop-color="#63f6d5"/><stop offset="1" stop-color="#ba9bff"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#b2d4ff" opacity=".19"/></pattern>
+<clipPath id="clip"><rect width="1200" height="308" rx="24"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1200" height="308" fill="url(#bg)"/><rect x="600" width="600" height="308" fill="url(#dots)"/>
+<circle cx="925" cy="154" r="112" fill="none" stroke="#7bf4da" stroke-width="16" stroke-linecap="round" stroke-dasharray="545 900" transform="rotate(-90 925 154)"/><circle cx="925" cy="154" r="80" fill="none" stroke="#b2abff" stroke-width="16" stroke-linecap="round" stroke-dasharray="344 900" transform="rotate(-90 925 154)"/><circle cx="925" cy="154" r="48" fill="none" stroke="#87c7ff" stroke-width="16" stroke-linecap="round" stroke-dasharray="110 900" transform="rotate(-90 925 154)"/><g font-family="Arial, Helvetica, sans-serif"><circle cx="68" cy="67" r="6" fill="#7bf4da"/><text x="88" y="74" font-size="19" letter-spacing="3" font-weight="bold" fill="#7bf4da">PRODUCTIVITY</text>
+<text x="58" y="177" font-size="88" font-weight="bold" letter-spacing="-3" fill="#fff">StudyFlow</text>
+<text x="62" y="238" font-size="29" fill="#dce7fa">Focus sessions and movement breaks</text></g></g></svg>

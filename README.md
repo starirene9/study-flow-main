@@ -1,42 +1,25 @@
-# StudyFlow
+![StudyFlow — Focus sessions and movement breaks](assets/cover.svg)
 
-StudyFlow is a timer-first productivity web app that alternates between **Focus** and **Workout** sessions:
+<p align="center"><a href="https://study-flow-999.netlify.app"><strong>Open StudyFlow</strong></a> &nbsp; · &nbsp; <a href="#local-development">Run locally</a> &nbsp; · &nbsp; <a href="DEPLOY.md">Deployment guide</a></p>
 
-**Focus -> Workout -> Repeat**
+**React · TypeScript · Supabase · Tailwind CSS**
 
-It helps users maintain concentration, reduce sedentary study patterns, and review progress through daily summaries.
+StudyFlow alternates focused work with movement breaks. Set both durations once, then follow the timer instead of switching between a stopwatch, a workout playlist and a notebook.
 
-## Live Service
+## Try one cycle
 
-- Production: `https://study-flow-999.netlify.app`
-- Repository: `https://github.com/starirene9/study-flow-main`
+| Stage | What to try |
+| --- | --- |
+| Focus | Start a short session. Pause and resume it to check the remaining time. |
+| Workout | Let the timer switch modes automatically and play a saved YouTube workout. |
+| Review | Open the daily summary to see both totals and when each session happened. |
 
-## Core Features
+## Inside the app
 
-- Focus/Workout cycle timer with automatic session transitions
-- Session controls: start, pause, resume, stop
-- Daily summary with focus/workout totals and timeline visualization
-- YouTube workout video management (selection, deduplication, activation)
-- Authentication with Supabase (sign up, sign in, sign out)
-- Password reset and password update flow
-- Bilingual UI (Korean/English) and dark mode
-
-## Tech Stack
-
-- **Frontend**: React 18, TypeScript, Vite
-- **UI**: Tailwind CSS, shadcn/ui, Radix UI
-- **Routing**: React Router v6
-- **State Management**: Context API (`AuthContext`, `StudyFlowContext`)
-- **Data/Auth**: Supabase
-- **Deployment**: Netlify
-
-## Architecture at a Glance
-
-- `src/pages/`: Route-level screens (`/`, `/focus`, `/workout`, `/summary`, `/auth`)
-- `src/context/AuthContext.tsx`: Auth lifecycle and auth actions
-- `src/context/StudyFlowContext.tsx`: Timer/session domain state and transitions
-- `src/lib/storage.ts`: Settings, logs, and YouTube link persistence
-- `src/lib/supabase.ts`: Supabase client initialization (env-variable enforced)
+- [Session state](src/context/StudyFlowContext.tsx) coordinates the countdown, transitions and daily summaries.
+- [Storage](src/lib/storage.ts) handles settings, activity logs and saved video links.
+- [Authentication](src/context/AuthContext.tsx) manages sign-in and account state through [Supabase](src/lib/supabase.ts).
+- [Interface components](src/components/studyflow) include the timer, timeline and video controls. The app supports English, Korean and dark mode.
 
 ## Local Development
 
